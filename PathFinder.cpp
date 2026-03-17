@@ -88,6 +88,6 @@ void PathFinder::draw(Maze& maze)
    for (auto& p : path)
    {
        DrawBox( p.x * maze.TILE,p.y * maze.TILE, p.x * maze.TILE + maze.TILE - 1,p.y * maze.TILE + 
-           maze.TILE - 1, GetColor(0, 255,0 ), TRUE);
+           maze.TILE - 1, GetColor(65 ,105 ,225), TRUE);
    }
 }

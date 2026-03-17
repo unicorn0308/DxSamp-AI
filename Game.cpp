@@ -51,7 +51,7 @@ void Game::draw()
         goal.y * maze.TILE,
         goal.x * maze.TILE + maze.TILE - 1,
         goal.y * maze.TILE + maze.TILE - 1,
-        GetColor(255, 255, 0),
+        GetColor(0, 128, 0),
         TRUE
     );
 
