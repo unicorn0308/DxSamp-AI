@@ -12,12 +12,12 @@ void Game::init()
 
 void Game::update()
 {
-    if (CheckHitKey(KEY_INPUT_P))
+    if (CheckHitKey(KEY_INPUT_M))
     {
         path.search(maze, player.pos, goal);
     }
 
-    if (CheckHitKey(KEY_INPUT_O))
+    if (CheckHitKey(KEY_INPUT_G))
     {
         autoMoveFlag = true;
     }
